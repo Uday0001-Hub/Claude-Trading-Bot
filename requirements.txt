@@ -1,0 +1,203 @@
+python-telegram-bot==21.6
+yfinance==0.2.40
+pandas==2.2.2
+numpy==1.26.4
+╔══════════════════════════════════════════════════════════════╗
+║         TELEGRAM TRADING SIGNAL BOT — SETUP GUIDE           ║
+║                      Version 3.0                             ║
+╚══════════════════════════════════════════════════════════════╝
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  SYSTEM REQUIREMENTS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  Operating System  : Windows 10/11, macOS, ya Linux (koi bhi)
+  Python Version    : Python 3.10 ya usse upar (3.11 recommended)
+  Internet          : Zaroori hai (CoinGecko + NSE data fetch hota hai)
+  RAM               : Minimum 512 MB free
+  Storage           : ~100 MB free space
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  PYTHON LIBRARIES (pip se install hongi)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  Library                Version       Kaam
+  ─────────────────────────────────────────────────────────────
+  python-telegram-bot    21.6+         Telegram bot framework
+  yfinance               0.2.40+       Indian stocks data (NSE/BSE)
+  pandas                 2.0+          Data analysis
+  numpy                  1.24+         Mathematical calculations
+  requests               2.28+         CoinGecko API calls
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  STEP 1 — PYTHON INSTALL KARO
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  Windows:
+    1. https://www.python.org/downloads/ par jao
+    2. "Download Python 3.11" button dabao
+    3. Installer chalao
+    4. ⚠️  IMPORTANT: "Add Python to PATH" checkbox ZAROOR tick karo
+    5. Install Now dabao
+
+  Check karo (Command Prompt mein):
+    python --version
+    >> Python 3.11.x dikhna chahiye
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  STEP 2 — LIBRARIES INSTALL KARO
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  Command Prompt / Terminal kholo aur yeh command chalao:
+
+    pip install python-telegram-bot==21.6 yfinance pandas numpy requests
+
+  Ek ek karke bhi install kar sakte ho:
+
+    pip install python-telegram-bot==21.6
+    pip install yfinance
+    pip install pandas
+    pip install numpy
+    pip install requests
+
+  ✅ Sab install hone ke baad yeh command se verify karo:
+    pip list
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  STEP 3 — TELEGRAM BOT TOKEN BANAO
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  1. Telegram app kholo
+  2. Search karo: @BotFather
+  3. /start bhejo
+  4. /newbot bhejo
+  5. Bot ka naam likho  (Example: "My Trading Bot")
+  6. Bot ka username likho (Example: "mytrading_signals_bot")
+     ⚠️  Username ke end mein "bot" hona zaroori hai
+  7. BotFather aapko ek TOKEN dega, jaise:
+        1234567890:AAFxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+  8. Yeh token copy karke rakh lo — agle step mein kaam aayega
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  STEP 4 — BOT FILE MEIN TOKEN SET KARO
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  1. trading_signal_bot.py file kholo (Notepad ya VS Code mein)
+  2. Line 17 dhundo:
+        BOT_TOKEN = "YOUR_TELEGRAM_BOT_TOKEN_HERE"
+  3. Apna token yahan paste karo:
+        BOT_TOKEN = "1234567890:AAFxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+  4. File save karo (Ctrl+S)
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  STEP 5 — BOT CHALAO
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  1. Command Prompt mein us folder mein jao jahan file hai:
+        cd C:\Users\YourName\Downloads
+
+  2. Bot chalao:
+        python trading_signal_bot.py
+
+  3. Yeh message dikhega:
+        🤖 Trading Signal Bot v3 chal raha hai...
+        ⏱️  Auto scan: har 5 minute mein
+        👉 Telegram par /start bhejein
+
+  4. Telegram kholo → apne bot ko search karo → /start bhejo
+
+  ⚠️  Bot band karne ke liye: Ctrl + C dabao
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  BOT COMMANDS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  /start          Main menu kholo
+  /signal BTC     BTC ka signal dekho
+  /signal TCS     TCS ka signal dekho
+  /status         Auto scan ka status dekho
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  AVAILABLE SYMBOLS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  CRYPTO (CoinGecko se data aata hai — free, no API key):
+    BTC/USDT   — Bitcoin
+    ETH/USDT   — Ethereum
+    BNB/USDT   — BNB
+    SOL/USDT   — Solana
+    XRP/USDT   — Ripple
+
+  INDIAN STOCKS (yfinance / NSE se data aata hai):
+    RELIANCE   — Reliance Industries
+    TCS        — Tata Consultancy Services
+    INFOSYS    — Infosys Ltd
+    HDFC BANK  — HDFC Bank
+    NIFTY 50   — Nifty 50 Index
+    SENSEX     — BSE Sensex Index
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  AUTO SCAN FEATURES
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  ▶️  Auto Scan ON   — Har 5 minute mein sabhi symbols scan
+  ⏹  Auto Scan OFF  — Automatic scan band
+  🔔 Alert Mode ON  — Sirf BUY/SELL signal change hone par notify
+  📊 Alert Mode OFF — Har scan mein sabhi symbols ki full report
+  🔄 Manual Scan    — Abhi turant scan karo
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  COMMON ERRORS AUR FIX
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  Error: "python not found"
+  Fix : Python install karo aur PATH mein add karo (Step 1)
+
+  Error: "ModuleNotFoundError: No module named 'telegram'"
+  Fix : pip install python-telegram-bot==21.6
+
+  Error: "ModuleNotFoundError: No module named 'yfinance'"
+  Fix : pip install yfinance
+
+  Error: "Unauthorized" ya "Invalid token"
+  Fix : BOT_TOKEN sahi paste karo (Step 4)
+
+  Error: "Data unavailable" for crypto
+  Fix : Internet connection check karo
+        Ya 1 minute wait karo (CoinGecko free rate limit: 30 req/min)
+
+  Error: "Data unavailable" for stocks
+  Fix : Indian stock market band hoga (9:15 AM – 3:30 PM weekdays)
+        Weekend par historical data aata hai, live nahi
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  BOT 24/7 CHALAANE KE LIYE (Optional)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  Agar aap chahte ho ki bot hamesha chale (PC band hone ke baad bhi):
+
+  Option A — Free Cloud (PythonAnywhere):
+    1. pythonanywhere.com par free account banao
+    2. Files upload karo
+    3. Always-on task setup karo
+
+  Option B — Free Cloud (Railway.app):
+    1. railway.app par GitHub se login karo
+    2. New project → Deploy from GitHub
+    3. BOT_TOKEN environment variable mein set karo
+
+  Option C — VPS (Paid, ~$4/month):
+    DigitalOcean, Hostinger, ya AWS Lightsail use karo
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  IMPORTANT DISCLAIMER
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  ⚠️  Yeh bot sirf EDUCATIONAL PURPOSE ke liye banaya gaya hai.
+  ⚠️  Yeh signals guaranteed profit nahi dete.
+  ⚠️  Trading mein risk hota hai — apna paisa invest karne se
+      pehle apna khud research karein ya SEBI registered
+      financial advisor se salah lein.
+  ⚠️  Past performance future results ki guarantee nahi hai.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
